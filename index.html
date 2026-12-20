@@ -215,14 +215,14 @@
     {
       id: "autoplan",
       name: "AutoPlan",
-      desc: "카톡·문자 일정 자동 등록 (사전 이메일 등록)",
+      desc: "카톡·문자 일정 자동 등록",
       testerUrl: "https://play.google.com/apps/testing/com.pickle.autocalendar",
       installUrl: "https://play.google.com/store/apps/details?id=com.pickle.autocalendar"
     },
     {
       id: "autonoti",
       name: "AutoNoti",
-      desc: "중요 알림 읽어주기·광고 차단 (사전 이메일 등록)",
+      desc: "중요 알림 읽어주기·광고 차단",
       testerUrl: "https://play.google.com/apps/testing/com.pickle.autonoti",
       installUrl: "https://play.google.com/store/apps/details?id=com.pickle.autonoti"
     },
@@ -297,14 +297,14 @@
 
   function build() {
     var html = '';
-    // 1단계: 그룹 참여
+    // 1번 카드: 그룹 참여
     html += cardHtml(
       0, 1, GROUP.title, GROUP.desc,
       '<div class="actions">' +
         '<a class="btn blue" data-step="0" data-act="group" href="' + GROUP.url + '" target="_blank" rel="noopener">' + GROUP.action + '</a>' +
       '</div>'
     );
-    // 2~5단계: 앱 카드
+    // 2~5번 카드: 앱 카드
     APPS.forEach(function (app, idx) {
       var step = idx + 1;
       html += cardHtml(
